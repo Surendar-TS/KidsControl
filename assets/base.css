@@ -1,0 +1,29 @@
+@font-face{font-family:Outfit;src:url(outfit.woff2);font-weight:100 900}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body,button,input{margin:0;font:inherit;color:inherit}
+body{font-family:Outfit,sans-serif;user-select:none}
+button{border:0;background:none;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-weight:550;transition:transform .14s}
+button:active{transform:scale(.96)}
+h1,h2,p{margin:0}
+h1,h2{letter-spacing:-.035em;font-weight:650}
+p{line-height:1.45}
+svg{width:1.35em;height:1.35em;flex:none}
+.row,.brand{display:flex;align-items:center;gap:.65em}
+.between{justify-content:space-between}
+.brand{font-weight:700;letter-spacing:-.04em;gap:.45em}
+.logo{width:1.7em;height:1.34em;border-radius:.5em;background:#5d50e6;position:relative;display:inline-block}
+.logo:before,.logo:after{content:'';position:absolute;background:white;left:30%;top:34%;height:33%;width:11%;border-radius:1em}
+.logo:after{left:59%}
+#toast{position:fixed;z-index:5;background:#292445;color:white;font-weight:500;border-radius:1em;bottom:14%;left:50%;transform:translateX(-50%);padding:.9em 1.3em;text-align:center;box-shadow:0 5px 28px #17164133;width:max-content;max-width:88%}
+#toast:empty{display:none}
+.appicon{height:2.8em;width:2.8em;object-fit:contain;border-radius:25%;flex:none;display:grid;place-items:center;background:#eeeaff;color:#5848ce;font-weight:650}
+.ellipsis{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#toast{pointer-events:none}
+/* WebView 83 and earlier do not support flex gap. */
+@supports not (aspect-ratio: 1 / 1){
+ .row>*+*{margin-left:.6em}
+ .logo{margin-right:.45em}
+ button svg:first-child:not(:last-child){margin-right:.45em}
+ .item>*+*{margin-left:12px}
+ .keys>*+*{margin-left:10px}
+}

@@ -1,0 +1,3 @@
+<resources>
+<string name="guard_description">When Kids mode is on, KidsControl checks the foreground app name and the time to return to the kids screen when access is blocked. It does not read screen content. The paired phone on your network can see viewing status and change limits.</string>
+</resources>
